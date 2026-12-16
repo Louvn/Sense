@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sense: A Guessing Game</title>
+
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <section class="info" id="infoCard">
+        <b id="infoName"></b>
+        <span id="infoCreator"></span>
+        ---------------------------
+        <span id="infoAttempt"></span>
+        <span id="infoSentence"></span>
+    </section>
+
+    <button class="menuButton" id="menuButton">=> Menu</button>
+
+    <div class="gameCard" id="gameCard">
+        <h1>Give it a Sense!</h1>
+        <div id="sentenceParts" class="sentenceParts"></div>
+
+        <template id="attemptTemplate">
+            <div class="inputField" spellcheck="false" contenteditable></div>
+            <button class="sendButton">Send</button>
+        </template>
+    </div>
+
+    <div class="menuCard" id="menuCard">
+        <h1>Sense</h1>
+
+        <button id="returnButton">Return to Game</button>
+
+        <fieldset>
+            <legend>Levels</legend>
+            
+            <ul id="levelList">
+                <template id="levelTemplate">
+                    <button id="level">
+                        <h2></h2>
+                        <span></span>
+                    </button>
+                </template>
+            </ul>
+        </fieldset>
+    </div>
+
+    <div id="feedbackLayer"></div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
